@@ -7,11 +7,11 @@ We don't intend be an all encompassing library, but instead provide very special
 ### How You Can Help
 If you find this project useful, you may want to consider supporting its future development.
 There are a number of ways to support the project (in no particular order):
-+ Test and report issues
-+ Contribute patches
-+ Help others on the mailing list
-+ Contribute documentation, examples and test cases
-+ Spread the word
++ Test and report issues.
++ Help others on the [mailing list](https://fedorahosted.org/mailman/listinfo/quarterback-devel).
++ Contribute documentation, examples and test cases.
++ Contribute patches.
++ Spread the word.
 
 ### Mailing List
 [Here is the mailing list](https://fedorahosted.org/mailman/listinfo/quarterback-devel) and the address to
