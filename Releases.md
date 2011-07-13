@@ -3,7 +3,6 @@ Version gzip xz ChangeLog sha256 Doxygen
 0.1.0 [libqb-0.1.0.tar.gz] (https://fedorahosted.org/releases/q/u/quarterback/libqb-0.1.0.tar.gz)
 [Changelog](https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.1.0)
 [libqb-0.1.0.sha256](https://fedorahosted.org/releases/q/u/quarterback/libqb-0.1.0.sha256)
-<none>
 
 0.2.0 [libqb-0.2.0.tar.gz](https://fedorahosted.org/releases/q/u/quarterback/libqb-0.2.0.tar.gz) [Changelog] (https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.2.0) [libqb-0.2.0.sha256] (https://fedorahosted.org/releases/q/u/quarterback/libqb-0.2.0.sha256) <none>
 
