@@ -1,0 +1,94 @@
+=== What is libqb? ===
+libqb is a library with the primary purpose of providing high performance client server reusable features.
+It provides high performance logging, tracing, ipc, and poll.
+
+The initial features of libqb comes from the features of [http://www.corosync.org corosync]
+that were thought to useful to other projects.
+
+We don't intend be an all encompassing library, but instead provide very specially focused APIs that are highly tuned for maximum performance for client/server applications.
+
+See the [https://github.com/asalkeld/libqb/blob/master/README.markdown README]
+
+=== Mailing List ===
+[https://fedorahosted.org/mailman/listinfo/quarterback-devel Here is the mailing list] and the address to
+email is quarterback-devel@lists.fedorahosted.org
+
+=== Licensing ===
+libqb is LGPL-2.1
+
+=== How You Can Help ===
+If you find this project useful, you may want to consider supporting its future development.
+
+There are a number of ways to support the project (in no particular order):
+* Spread the word
+* Contribute patches
+* Help others on the mailing list
+* Contribute documentation, examples and test cases
+* [https://github.com/asalkeld/libqb/issues Fix bugs]
+
+=== Releases ===
+{|
+!Version
+!gzip
+!xz
+!ChangeLog
+!sha256
+!Doxygen
+!ABI Compat Report
+|-
+|0.3.0
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.3.0.tar.gz libqb-0.3.0.tar.gz]
+|
+|[https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.3.0 Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.3.0.sha256 libqb-0.3.0.sha256]
+|[http://libqb.org/html/doxygen-0.3.0 doxygen-0.3.0]
+|
+|-
+|0.4.0
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.4.0.tar.gz libqb-0.4.0.tar.gz]
+|
+|[https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.4.0 Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.4.0.sha256 libqb-0.4.0.sha256]
+|[http://libqb.org/html/doxygen-0.4.0 doxygen-0.4.0]
+|
+|-
+|0.4.1
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.4.1.tar.gz libqb-0.4.1.tar.gz]
+|
+|[https://fedorahosted.org/releases/q/u/quarterback/ChangeLog-0.4.1 Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.4.1.sha256 libqb-0.4.1.sha256]
+|[http://libqb.org/html/doxygen-0.4.1 doxygen-0.4.1]
+|[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.4.0_to_0.4.1.html 0.4.0_to_0.4.1]
+|-
+|0.5.0
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.5.0.tar.gz libqb-0.5.0.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.5.0.tar.xz libqb-0.5.0.tar.xz]
+|[https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.5.0 Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.5.0.sha256 libqb-0.5.0.sha256]
+|[http://libqb.org/html/doxygen-0.5.0 doxygen-0.5.0]
+|[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.4.1_to_0.5.0.html 0.4.1_to_0.5.0]
+|-
+|0.5.1
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.5.1.tar.gz libqb-0.5.1.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.5.1.tar.xz libqb-0.5.1.tar.xz]
+|[https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.5.1 Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.5.1.sha256 libqb-0.5.1.sha256]
+|[http://libqb.org/html/doxygen-0.5.1 doxygen-0.5.1]
+|[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.5.0_to_0.5.1.html 0.5.0_to_0.5.1]
+|-
+|0.6.0
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.6.0.tar.gz libqb-0.6.0.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.6.0.tar.xz libqb-0.6.0.tar.xz]
+|[https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.6.0 Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.6.0.sha256 libqb-0.6.0.sha256]
+|[http://libqb.org/html/doxygen-0.6.0 doxygen-0.6.0]
+|[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.5.1_to_0.6.0.html 0.5.1_to_0.6.0]
+|-
+|0.7.0
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.7.0.tar.gz libqb-0.7.0.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.7.0.tar.xz libqb-0.7.0.tar.xz]
+|[https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.7.0 Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.7.0.sha256 libqb-0.7.0.sha256]
+|[http://libqb.org/html/doxygen-0.7.0 doxygen-0.7.0]
+|[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.6.0_to_0.7.0.html 0.6.0_to_0.7.0]
+|}
