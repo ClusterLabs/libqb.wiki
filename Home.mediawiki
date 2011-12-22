@@ -92,3 +92,13 @@ There are a number of ways to support the project (in no particular order):
 |[http://libqb.org/html/doxygen-0.7.0 doxygen-0.7.0]
 |[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.6.0_to_0.7.0.html 0.6.0_to_0.7.0]
 |}
+
+=== What distros ship libqb? ===
+* Fedora (14, 15, 16)
+* Mandriva
+
+=== Who is using libqb? ===
+* [http://www.corosync.org corosync]
+* [http://www.clusterlabs.org pacemaker]
+* [http://www.pacemaker-cloud.org pacemaker-cloud]
+* [http://www.kronosnet.org/ kronosnet]
