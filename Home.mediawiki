@@ -107,7 +107,7 @@ There are a number of ways to support the project (in no particular order):
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.8.1.sha256 libqb-0.8.1.sha256]
 |[http://libqb.org/html/doxygen-0.8.1 doxygen-0.8.1]
 |[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.7.0_to_0.8.1.html 0.7.0_to_0.8.1]
-|[http://libqb.org/html/coverity-0.8.1 coverity-0.8.1]
+|[http://libqb.org/html/coverity-0.8.1 coverity-0.8.0]
 |}
 
 === What distros ship libqb? ===
