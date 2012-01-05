@@ -100,14 +100,14 @@ There are a number of ways to support the project (in no particular order):
 |[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.6.0_to_0.7.0.html 0.6.0_to_0.7.0]
 |
 |-
-|0.8.0
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.8.0.tar.gz libqb-0.8.0.tar.gz]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.8.0.tar.xz libqb-0.8.0.tar.xz]
-|[https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.8.0 Changelog]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.8.0.sha256 libqb-0.8.0.sha256]
-|[http://libqb.org/html/doxygen-0.8.0 doxygen-0.8.0]
-|[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.7.0_to_0.8.0.html 0.7.0_to_0.8.0]
-|[http://libqb.org/html/coverity-0.8.0 coverity-0.8.0]
+|0.8.1
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.8.1.tar.gz libqb-0.8.1.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.8.1.tar.xz libqb-0.8.1.tar.xz]
+|[https://fedorahosted.org/releases/q/u/quarterback/Changelog-0.8.1 Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.8.1.sha256 libqb-0.8.1.sha256]
+|[http://libqb.org/html/doxygen-0.8.1 doxygen-0.8.1]
+|[https://fedorahosted.org/releases/q/u/quarterback/abi_compat_report_0.7.0_to_0.8.1.html 0.7.0_to_0.8.1]
+|[http://libqb.org/html/coverity-0.8.1 coverity-0.8.1]
 |}
 
 === What distros ship libqb? ===
