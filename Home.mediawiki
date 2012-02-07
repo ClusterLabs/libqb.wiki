@@ -117,11 +117,19 @@ There are a number of ways to support the project (in no particular order):
 |[http://libqb.org/html/0.9.0/doxygen doxygen-0.9.0]
 |[http://libqb.org/html/0.9.0/abi_compat_report_0.8.1_to_0.9.0.html 0.8.1_to_0.9.0]
 |[http://libqb.org/html/0.9.0/coverity coverity-0.9.0]
-
+|-
+|0.10.0
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.10.0.tar.gz libqb-0.10.0.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.10.0.tar.xz libqb-0.10.0.tar.xz]
+|[http://libqb.org/html/0.10.0/Changelog.txt Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.10.0.sha256 libqb-0.10.0.sha256]
+|[http://libqb.org/html/0.10.0/doxygen doxygen-0.9.0]
+|[http://libqb.org/html/0.10.0/abi_compat_report_0.9.0_to_0.10.0.html 0.9.0_to_0.10.0]
+|[http://libqb.org/html/0.10.0/coverity coverity-0.10.0]
 |}
 
 === What distros ship libqb? ===
-* Fedora (14, 15, 16)
+* Fedora (14, 15, 16, 17)
 * Mandriva
 
 === Who is using libqb? ===
