@@ -126,11 +126,21 @@ There are a number of ways to support the project (in no particular order):
 |[http://libqb.org/html/0.11.1/doxygen doxygen]
 |[http://libqb.org/html/0.11.1/0.11.0_to_0.11.1.html 0.11.0_to_0.11.1]
 |[http://libqb.org/html/0.11.1/coverity coverity]
+|-
+|0.13.0
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.13.0.tar.gz libqb-0.13.0.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.13.0.tar.xz libqb-0.13.0.tar.xz]
+|[http://libqb.org/html/0.13.0/Changelog.txt Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.13.0.sha256 libqb-0.13.0.sha256]
+|[http://libqb.org/html/0.13.0/doxygen doxygen]
+|[http://libqb.org/html/0.13.0/0.11.1_to_0.13.0.html 0.11.1_to_0.13.0]
+|[http://libqb.org/html/0.13.0/coverity coverity]
 |}
 
 === What distros ship libqb? ===
-* Fedora (14, 15, 16, 17)
+* Fedora
 * Mandriva
+* Debian
 
 === Who is using libqb? ===
 * [http://www.corosync.org corosync]
