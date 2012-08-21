@@ -109,5 +109,4 @@ There are a number of ways to support the project (in no particular order):
 === Who is using libqb? ===
 * [http://www.corosync.org corosync]
 * [http://www.clusterlabs.org pacemaker]
-* [http://www.pacemaker-cloud.org pacemaker-cloud]
 * [http://www.kronosnet.org/ kronosnet]
