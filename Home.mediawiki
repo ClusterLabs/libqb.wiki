@@ -26,6 +26,9 @@ There are a number of ways to support the project (in no particular order):
 * Contribute documentation, examples and test cases
 * [https://github.com/asalkeld/libqb/issues Fix bugs]
 
+=== Travis CI ===
+[http://travis-ci.org/#!/asalkeld/libqb Travis CI]
+
 === Releases ===
 {|
 !Version
