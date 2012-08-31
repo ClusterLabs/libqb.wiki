@@ -108,6 +108,10 @@ There are a number of ways to support the project (in no particular order):
 * Fedora
 * Mandriva
 * Debian
+* Ubuntu
+* Mandrake
+* Scientific Linux
+* Gentoo
 
 === Who is using libqb? ===
 * [http://www.corosync.org corosync]
