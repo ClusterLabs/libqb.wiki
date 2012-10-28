@@ -40,42 +40,6 @@ There are a number of ways to support the project (in no particular order):
 !ABI Report
 !Coverity Report
 |-
-|0.10.0
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.10.0.tar.gz libqb-0.10.0.tar.gz]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.10.0.tar.xz libqb-0.10.0.tar.xz]
-|[http://libqb.org/html/0.10.0/Changelog.txt Changelog]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.10.0.sha256 libqb-0.10.0.sha256]
-|[http://libqb.org/html/0.10.0/doxygen doxygen]
-|[http://libqb.org/html/0.10.0/0.9.0_to_0.10.0.html 0.9.0_to_0.10.0]
-|[http://libqb.org/html/0.10.0/coverity coverity]
-|-
-|0.10.1
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.10.1.tar.gz libqb-0.10.1.tar.gz]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.10.1.tar.xz libqb-0.10.1.tar.xz]
-|[http://libqb.org/html/0.10.1/Changelog.txt Changelog]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.10.1.sha256 libqb-0.10.1.sha256]
-|[http://libqb.org/html/0.10.1/doxygen doxygen]
-|[http://libqb.org/html/0.10.1/0.10.0_to_0.10.1.html 0.10.0_to_0.10.1]
-|[http://libqb.org/html/0.10.1/coverity coverity]
-|-
-|0.11.0
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.11.0.tar.gz libqb-0.11.0.tar.gz]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.11.0.tar.xz libqb-0.11.0.tar.xz]
-|[http://libqb.org/html/0.11.0/Changelog.txt Changelog]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.11.0.sha256 libqb-0.11.0.sha256]
-|[http://libqb.org/html/0.11.0/doxygen doxygen]
-|[http://libqb.org/html/0.11.0/0.10.1_to_0.11.0.html 0.10.1_to_0.11.0]
-|[http://libqb.org/html/0.11.0/coverity coverity]
-|-
-|0.11.1
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.11.1.tar.gz libqb-0.11.1.tar.gz]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.11.1.tar.xz libqb-0.11.1.tar.xz]
-|[http://libqb.org/html/0.11.1/Changelog.txt Changelog]
-|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.11.1.sha256 libqb-0.11.1.sha256]
-|[http://libqb.org/html/0.11.1/doxygen doxygen]
-|[http://libqb.org/html/0.11.1/0.11.0_to_0.11.1.html 0.11.0_to_0.11.1]
-|[http://libqb.org/html/0.11.1/coverity coverity]
-|-
 |0.13.0
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.13.0.tar.gz libqb-0.13.0.tar.gz]
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.13.0.tar.xz libqb-0.13.0.tar.xz]
@@ -111,6 +75,15 @@ There are a number of ways to support the project (in no particular order):
 |[http://libqb.org/html/0.14.2/doxygen doxygen]
 |[http://libqb.org/html/0.14.2/0.14.1_to_0.14.2.html 0.14.1_to_0.14.2]
 |[http://libqb.org/html/0.14.2/coverity coverity]
+|-
+|0.14.3
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.14.3.tar.gz libqb-0.14.3.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.14.3.tar.xz libqb-0.14.3.tar.xz]
+|[http://libqb.org/html/0.14.3/Changelog.txt Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.14.3.sha256 libqb-0.14.3.sha256]
+|[http://libqb.org/html/0.14.3/doxygen doxygen]
+|[http://libqb.org/html/0.14.3/0.14.2_to_0.14.3.html 0.14.2_to_0.14.3]
+|[http://libqb.org/html/0.14.3/coverity coverity]
 |}
 
 === What distros ship libqb? ===
