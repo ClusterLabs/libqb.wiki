@@ -84,6 +84,15 @@ There are a number of ways to support the project (in no particular order):
 |[http://libqb.org/html/0.14.3/doxygen doxygen]
 |[http://libqb.org/html/0.14.3/0.14.2_to_0.14.3.html 0.14.2_to_0.14.3]
 |[http://libqb.org/html/0.14.3/coverity coverity]
+|-
+|0.14.4
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.14.4.tar.gz libqb-0.14.4.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.14.4.tar.xz libqb-0.14.4.tar.xz]
+|[http://libqb.org/html/0.14.4/Changelog.txt Changelog]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.14.4.sha256 libqb-0.14.4.sha256]
+|[http://libqb.org/html/0.14.4/doxygen doxygen]
+|[http://libqb.org/html/0.14.4/0.14.3_to_0.14.4.html 0.14.3_to_0.14.4]
+|[http://libqb.org/html/0.14.4/coverity coverity]
 |}
 
 === What distros ship libqb? ===
