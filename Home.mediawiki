@@ -100,7 +100,7 @@ There are a number of ways to support the project (in no particular order):
 |[http://ClusterLabs.github.com/libqb/0.16.0/Changelog.txt Changelog]
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.16.0.sha256 libqb-0.16.0.sha256]
 |
-|
+|[http://ClusterLabs.github.com/libqb/0.16.0/0.14.4_to_0.16.0.html 0.14.4_to_0.16.0]
 |
 |}
 
