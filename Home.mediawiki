@@ -97,7 +97,7 @@ There are a number of ways to support the project (in no particular order):
 |0.16.0
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.16.0.tar.gz libqb-0.16.0.tar.gz]
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.16.0.tar.xz libqb-0.16.0.tar.xz]
-|
+|[http://ClusterLabs.github.com/libqb/0.16.0/Changelog.txt Changelog]
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.16.0.sha256 libqb-0.16.0.sha256]
 |
 |
