@@ -88,11 +88,20 @@ There are a number of ways to support the project (in no particular order):
 |0.14.4
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.14.4.tar.gz libqb-0.14.4.tar.gz]
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.14.4.tar.xz libqb-0.14.4.tar.xz]
-|[http://asalkeld.github.com/libqb/0.14.4/Changelog.txt Changelog]
+|[http://ClusterLabs.github.com/libqb/0.14.4/Changelog.txt Changelog]
 |[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.14.4.sha256 libqb-0.14.4.sha256]
-|[http://asalkeld.github.com/libqb/0.14.4/doxygen doxygen]
-|[http://asalkeld.github.com/libqb/0.14.4/0.14.3_to_0.14.4.html 0.14.3_to_0.14.4]
-|[http://asalkeld.github.com/libqb/0.14.4/coverity coverity]
+|[http://ClusterLabs.github.com/libqb/0.14.4/doxygen doxygen]
+|[http://ClusterLabs.github.com/libqb/0.14.4/0.14.3_to_0.14.4.html 0.14.3_to_0.14.4]
+|[http://ClusterLabs.github.com/libqb/0.14.4/coverity coverity]
+|-
+|0.16.0
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.16.0.tar.gz libqb-0.16.0.tar.gz]
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.16.0.tar.xz libqb-0.16.0.tar.xz]
+|
+|[https://fedorahosted.org/releases/q/u/quarterback/libqb-0.16.0.sha256 libqb-0.16.0.sha256]
+|
+|
+|
 |}
 
 === What distros ship libqb? ===
