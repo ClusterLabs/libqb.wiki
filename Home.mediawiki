@@ -22,3 +22,5 @@ See the [http://clusterlabs.github.io/libqb/ Main Page] for further info.
 * [http://www.corosync.org corosync]
 * [http://www.clusterlabs.org pacemaker]
 * [http://www.kronosnet.org/ kronosnet]
+* [https://github.com/dkopecek/usbguard]
+* [https://github.com/ClusterLabs/booth]
