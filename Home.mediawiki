@@ -25,3 +25,4 @@ See the [http://clusterlabs.github.io/libqb/ Main Page] for further info.
 * [http://www.kronosnet.org/ kronosnet]
 * [https://github.com/dkopecek/usbguard usbguard]
 * [https://github.com/ClusterLabs/booth booth]
+* [https://github.com/ClusterLabs/sbd sbd]
